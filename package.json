@@ -77,7 +77,7 @@
     "chroma-js": "3.1.2",
     "class-variance-authority": "^0.7.1",
     "classnames": "2.5.1",
-    "cors": "2.8.5",
+    "cors": "2.8.6",
     "cross-env": "7.0.3",
     "daisyui": "4.12.24",
     "formik": "2.4.6",
@@ -108,7 +108,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.51.1",
-    "@types/cors": "2.8.17",
+    "@types/cors": "2.8.19",
     "@types/micromatch": "4.0.9",
     "@types/node": "22.13.9",
     "@types/prismjs": "1.26.5",
